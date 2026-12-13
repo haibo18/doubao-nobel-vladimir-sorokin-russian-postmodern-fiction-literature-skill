@@ -1,0 +1,5 @@
+name = "doubao-nobel-vladimir-sorokin-russian-postmodern-fiction-literature-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
